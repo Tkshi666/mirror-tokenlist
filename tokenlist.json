@@ -1,0 +1,15 @@
+{
+  "name": "Mirror Token List",
+  "timestamp": "2025-01-01T00:00:00Z",
+  "version": { "major": 1, "minor": 0, "patch": 0 },
+  "tokens": [
+    {
+      "chainId": 11155111,
+      "address": "0x594930815A0202669e26E1E14943c7B5e9C2be4d",
+      "name": "Tether USD",
+      "symbol": "USDT",
+      "decimals": 6,
+      "logoURI": "https://raw.githubusercontent.com/Tkshi666/mirror-tokenlist/main/usdt.png"
+    }
+  ]
+}
